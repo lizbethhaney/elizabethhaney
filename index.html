@@ -1,17 +1,111 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elizabeth Haney</title>
+<title>Elizabeth Haney | Founder of Dark Matter Network</title>
+<meta name="description" content="Elizabeth Haney helps technology founders find investors and strategic partners through Dark Matter Network.">
+<link rel="canonical" href="https://elizabethhaney.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%2342212c' width='64' height='64' rx='14'/%3E%3Ctext x='12' y='51' fill='%23fbf6ed' font-family='Georgia,serif' font-size='54' font-style='italic'%3EE%3C/text%3E%3C/svg%3E">
 <style>
-*{box-sizing:border-box}
-body{background:#f6f2ea;color:#3b1923;margin:0;padding:5vmin;min-height:100svh;display:grid}
-main{display:grid;place-items:center;text-align:center;border:1px solid #ae9583;position:relative;padding:6rem 1rem}
-small,p{font:12px/1.7 Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
-small{position:absolute;top:2rem;font:italic 32px Georgia;letter-spacing:-.1em}
-h1{font:normal clamp(3rem,10vw,11rem)/1 Georgia,serif;letter-spacing:-.06em;margin:0}
-em{font-weight:400}
-p:before{content:'';display:block;margin:2rem auto;width:4rem;border-top:1px solid #ae9583}
+* { box-sizing:border-box }
+:root { --paper:#faf6ed; --ink:#421d29; --rule:#cbbaac; --accent:#85402d }
+body { margin:auto; width:min(86%,1180px); color:var(--ink); background:var(--paper); font:17px/1.6 'Helvetica Neue',Arial,sans-serif }
+a { color:inherit; text-decoration:none }
+a:hover { text-decoration:underline; text-underline-offset:.3em }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:5px }
+header,nav,footer,.action,.project { display:flex; align-items:center; justify-content:space-between }
+header { padding:20px 0; border-bottom:1px solid var(--rule) }
+.signature { font:italic 39px/1 Georgia,serif; letter-spacing:-.13em; padding-right:.16em }
+nav { gap:clamp(22px,3.5vw,56px); font-size:15px }
+nav a,footer a { padding:.6em 0 }
+.intro { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:5%; padding:clamp(58px,6vw,92px) 0 }
+.label { font:600 11px/1.5 'Helvetica Neue',Arial,sans-serif; text-transform:uppercase; letter-spacing:.2em; color:var(--accent); margin:0 }
+h1,h3 { font:normal clamp(74px,9.1vw,130px)/.94 Georgia,'Times New Roman',serif; letter-spacing:-.065em; margin:.2em 0 .24em -.045em }
+h1 em { display:block; font-weight:normal }
+p { margin:0; color:#56443f }
+.bio { font-size:clamp(17px,1.4vw,20px); max-width:42ch }
+.action { margin-top:30px; display:inline-flex; gap:36px; padding:13px 23px; border-radius:40px; background:var(--ink); color:var(--paper); font-size:15px }
+.action:hover { background:#682d3c; text-decoration:none }
+.landscape { width:93%; justify-self:center; display:block }
+#work { display:grid; grid-template-columns:27% 1fr; border-top:1px solid var(--rule); padding:50px 0 58px; align-items:baseline }
+h3 { font-size:clamp(30px,3.4vw,46px); letter-spacing:-.045em; margin:0 0 16px; line-height:1.15 }
+.project { gap:14px }
+.project span { font:normal .73em Arial,sans-serif }
+#work p { max-width:64ch }
+footer { border-top:1px solid var(--rule); padding:20px 0 28px; flex-wrap:wrap; gap:6px 16px; font-size:14px }
+@media(max-width:760px) {
+  body { width:88%; font-size:16px }
+  header { padding:13px 0 }
+  .signature { font-size:33px }
+  nav { font-size:14px }
+  .intro { grid-template-columns:1fr; gap:36px; padding:46px 0 40px }
+  h1 { font-size:clamp(64px,17.5vw,96px); margin-top:.25em }
+  .landscape { width:min(83%,350px) }
+  #work { display:block; padding:34px 0 }
+  #work .label { margin-bottom:18px }
+  footer { font-size:13px }
+}
 </style>
-<body><main><small aria-hidden="true">EH</small><div><h1>Elizabeth <em>Haney</em></h1><p>Personal website coming soon</p></div></main></body>
+</head>
+<body>
+<header>
+  <span class="signature" aria-hidden="true">EH</span>
+  <nav aria-label="Main"><a href="#work">My work</a><a href="mailto:ceo.darkmatter@gmail.com">Contact <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+  <section class="intro" aria-labelledby="name">
+    <div>
+      <p class="label">Founder &amp; advisor</p>
+      <h1 id="name">Elizabeth <em>Haney</em></h1>
+      <p class="bio">I founded Dark Matter Network to help American technology founders meet investors and partners who understand what they’re building.</p>
+      <a class="action" href="mailto:ceo.darkmatter@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+    </div>
+    <svg class="landscape" viewBox="0 0 420 488" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path id="arch" d="M10 477V211a200 200 0 0 1 400 0v266Z"/>
+        <clipPath id="window"><use href="#arch"/></clipPath>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#f6ebd9"/><stop offset="1" stop-color="#f6d7be"/>
+        </linearGradient>
+        <linearGradient id="sun" x2="0" y2="1">
+          <stop stop-color="#bc5536"/><stop offset="1" stop-color="#ed9771"/>
+        </linearGradient>
+        <path id="line" d="M-20 233 C76 258 86 334 205 320 S338 213 442 245" fill="none"/>
+        <g id="lines" stroke-width="1.3">
+          <use href="#line"/><use href="#line" y="5"/><use href="#line" y="10"/><use href="#line" y="15"/>
+          <use href="#line" y="20"/><use href="#line" y="25"/><use href="#line" y="30"/><use href="#line" y="35"/>
+        </g>
+        <g id="ridge">
+          <path d="M-20 233 C76 258 86 334 205 320 S338 213 442 245V640H-20Z" stroke="none"/>
+          <use href="#lines"/><use href="#lines" y="40"/><use href="#lines" y="80"/><use href="#lines" y="120"/>
+          <use href="#lines" y="160"/><use href="#lines" y="200"/><use href="#lines" y="240"/>
+        </g>
+      </defs>
+      <g clip-path="url(#window)">
+        <use href="#arch" fill="url(#sky)"/>
+        <circle cx="244" cy="192" r="75" fill="url(#sun)"/>
+        <g fill="none" stroke="#aa6444" stroke-width=".7">
+          <circle cx="244" cy="192" r="86"/><circle cx="244" cy="192" r="91"/>
+        </g>
+        <use href="#ridge" transform="translate(-72 -62) scale(1.4 1)" fill="#efd5b7" stroke="#bd8460"/>
+        <use href="#ridge" transform="translate(470 -95) scale(-1.32 1.18) rotate(-7 210 230)" fill="#e5b393" stroke="#a35942"/>
+        <use href="#ridge" transform="translate(-55 15) scale(1.1 1) rotate(-16 220 260)" fill="#a45242" stroke="#f4c297"/>
+        <use href="#ridge" transform="translate(468 42) scale(-1.22 1.04) rotate(-13 210 260)" fill="#78343a" stroke="#dfa27e"/>
+        <use href="#ridge" transform="translate(-30 100) scale(1.26 1) rotate(-12 220 260)" fill="#421d29" stroke="#c48267"/>
+      </g>
+      <use href="#arch" fill="none" stroke="#8f503f" stroke-width="1.2"/>
+      <path d="M2 485V211a208 208 0 0 1 416 0v274Z" stroke="#9e674e" stroke-width=".9" fill="none"/>
+    </svg>
+  </section>
+  <section id="work" aria-labelledby="work-title">
+    <h2 class="label" id="work-title">My work</h2>
+    <div>
+      <h3><a class="project" href="https://darkmatternet.com/">Dark Matter Network <span aria-hidden="true">↗</span></a></h3>
+      <p>I work with founders on raising capital, finding strategic partners and pursuing federal contracts. My interests include quantum technology, space systems and the supply chains for critical minerals.</p>
+    </div>
+  </section>
+</main>
+<footer><span>© Elizabeth Haney</span><a href="mailto:ceo.darkmatter@gmail.com">ceo.darkmatter@gmail.com</a></footer>
+</body>
 </html>
